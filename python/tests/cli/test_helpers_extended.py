@@ -317,7 +317,7 @@ class TestRedactHeaders:
 
     def test_redacts_api_key(self):
         headers = {
-            "x-fastn-api-key": "9cbb710d583e17b370042825fee33a2bb7aaaa61",
+            "x-fastn-api-key": "example-api-key-not-a-real-credential-00",
         }
         redacted = _redact_headers(headers)
         assert redacted["x-fastn-api-key"].endswith("...")
